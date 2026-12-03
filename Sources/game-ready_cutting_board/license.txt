@@ -1,0 +1,8 @@
+Model Information:
+* title:	Game-ready Cutting Board
+* source:	https://sketchfab.com/3d-models/game-ready-cutting-board-6836ba5c3596405fa01f678700672cba
+* author:	Antarct1c (https://sketchfab.com/Antarct1c)
+
+Model License:
+* license type:	SKETCHFAB Standard (https://sketchfab.com/licenses)
+* requirements:	Under basic restrictions, use worldwide, on all types of media, commercially or not, and in all types of derivative works
